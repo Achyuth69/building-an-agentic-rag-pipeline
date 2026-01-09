@@ -154,4 +154,4 @@ This project is open source and available under the MIT License.
 
 ## 🙏 Acknowledgments
 
-This implementation is based on the article: [Building an Agentic RAG Pipeline](https://Achyuth69/building-an-agentic-rag-pipeline/)
+This implementation is based on the article: [Building an Agentic RAG Pipeline](https://github.com/Achyuth69/building-an-agentic-rag-pipeline)
